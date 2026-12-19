@@ -1,4 +1,4 @@
-# E-Commerce Supply Chain & Fulfillment Analytics
+﻿# E-Commerce Supply Chain & Fulfillment Analytics
 
 An end-to-end data analytics project using the Brazilian E-Commerce Public Dataset by Olist to examine order fulfillment, delivery performance, geographic patterns, product demand, seller performance, and customer experience.
 
@@ -12,7 +12,7 @@ The workflow covers data profiling, data quality validation, data cleaning, rela
 
 **Brazilian E-Commerce Public Dataset by Olist**
 
-Source: [Kaggle – Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+Source: [Kaggle - Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
 The dataset contains information about orders, customers, sellers, products, payments, reviews, and geolocation.
 
@@ -33,21 +33,21 @@ Eight cleaned datasets were loaded into the SQLite database, containing **1,289,
 
 ## Tools & Technologies
 
-- **Python** – Data profiling, cleaning, validation, and analysis
-- **Pandas** – Data manipulation and preprocessing
-- **SQL** – Data analysis, joins, aggregations, and analytical views
-- **SQLite** – Relational database storage and querying
-- **Power BI** – Planned business intelligence dashboard
+- **Python** - Data profiling, cleaning, validation, and analysis
+- **Pandas** - Data manipulation and preprocessing
+- **SQL** - Data analysis, joins, aggregations, and analytical views
+- **SQLite** - Relational database storage and querying
+- **Power BI** - Planned business intelligence dashboard
 
 ## Project Workflow
 
-1. **Data Profiling** – Examined dataset structure, missing values, duplicates, and key fields.
-2. **Data Quality Validation** – Checked primary keys, foreign keys, composite keys, business rules, and data anomalies.
-3. **Data Cleaning** – Standardized data types, removed exact duplicate geolocation records, and preserved relevant missing values.
-4. **Database Development** – Built an SQLite database with eight staging tables, indexes, and analytical views.
-5. **Data Reconciliation** – Compared source data with analytical views to verify record counts and aggregated values.
-6. **Business Analysis** – Analyzed fulfillment KPIs, geographic performance, seller performance, product categories, and customer experience.
-7. **Power BI Dashboard** – Planned as the next project phase.
+1. **Data Profiling** - Examined dataset structure, missing values, duplicates, and key fields.
+2. **Data Quality Validation** - Checked primary keys, foreign keys, composite keys, business rules, and data anomalies.
+3. **Data Cleaning** - Standardized data types, removed exact duplicate geolocation records, and preserved relevant missing values.
+4. **Database Development** - Built an SQLite database with eight staging tables, indexes, and analytical views.
+5. **Data Reconciliation** - Compared source data with analytical views to verify record counts and aggregated values.
+6. **Business Analysis** - Analyzed fulfillment KPIs, geographic performance, seller performance, product categories, and customer experience.
+7. **Power BI Dashboard** - Planned as the next project phase.
 
 ## Key Findings
 
@@ -71,7 +71,7 @@ Some states showed higher late-delivery rates within the eligible order populati
 | State | Eligible Orders | Late Rate |
 |---|---:|---:|
 | Alagoas (AL) | 397 | 23.93% |
-| Maranhão (MA) | 714 | 19.75% |
+| MaranhÃ£o (MA) | 714 | 19.75% |
 | Bahia (BA) | 3,252 | 14.02% |
 | Rio de Janeiro (RJ) | 12,330 | 13.50% |
 
@@ -93,8 +93,8 @@ Review scores differed between late and on-time deliveries:
 | Metric | Late Delivery | On-Time Delivery |
 |---|---:|---:|
 | Average Review Score | 2.57 | 4.29 |
-| Low Ratings (1–2) | 54.04% | 9.23% |
-| High Ratings (4–5) | 34.59% | 82.78% |
+| Low Ratings (1-2) | 54.04% | 9.23% |
+| High Ratings (4-5) | 34.59% | 82.78% |
 
 The results show an association between delivery timeliness and customer review scores. They should not be interpreted as proof of causation.
 
@@ -115,26 +115,26 @@ These cases are retained or flagged where appropriate and considered when defini
 
 ```text
 supply-chain-analytics/
-├── data/
-│   ├── raw/
-│   └── processed/
-├── db/
-├── docs/
-├── powerbi/
-├── reports/
-├── sql/
-│   ├── analysis/
-│   ├── investigation/
-│   └── views/
-├── src/
-│   ├── analysis/
-│   ├── cleaning/
-│   ├── database/
-│   ├── investigation/
-│   ├── profiling/
-│   └── validation/
-├── .gitignore
-└── README.md
+â”œâ”€â”€ data/
+â”‚   â”œâ”€â”€ raw/
+â”‚   â””â”€â”€ processed/
+â”œâ”€â”€ db/
+â”œâ”€â”€ docs/
+â”œâ”€â”€ powerbi/
+â”œâ”€â”€ reports/
+â”œâ”€â”€ sql/
+â”‚   â”œâ”€â”€ analysis/
+â”‚   â”œâ”€â”€ investigation/
+â”‚   â””â”€â”€ views/
+â”œâ”€â”€ src/
+â”‚   â”œâ”€â”€ analysis/
+â”‚   â”œâ”€â”€ cleaning/
+â”‚   â”œâ”€â”€ database/
+â”‚   â”œâ”€â”€ investigation/
+â”‚   â”œâ”€â”€ profiling/
+â”‚   â””â”€â”€ validation/
+â”œâ”€â”€ .gitignore
+â””â”€â”€ README.md
 ```
 
 Raw data, processed datasets, and local database files are excluded from version control.
@@ -159,3 +159,4 @@ Raw data, processed datasets, and local database files are excluded from version
 This analysis focuses on the operational information available in the Olist dataset. It does not measure warehouse stock levels, warehouse capacity, inventory utilization, or workforce productivity because the dataset does not provide those details.
 
 The findings are descriptive and should not be interpreted as evidence of causation.
+
